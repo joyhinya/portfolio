@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <a class="logo" href="#top" id="logo"></a>
+    <nav class="nav">
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="role" id="role"></p>
+        <h1 id="name"></h1>
+        <p class="intro" id="intro"></p>
+        <div class="hero-actions">
+          <a class="btn btn-pink" href="#projects">See my work</a>
+          <a class="btn" href="#contact">Get in touch</a>
+        </div>
+      </div>
+
+      <div class="hero-side">
+        <div class="avatar-row">
+          <div class="avatar" id="avatar"></div>
+          <span class="sticker">Always learning</span>
+        </div>
+        <pre class="code-card" aria-label="A short summary of me written as code"><code id="code-card"></code></pre>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="band band-yellow" id="skills">
+      <div class="inner">
+        <h2>What I work with</h2>
+        <p class="section-note">Pick a group to filter the list.</p>
+        <div class="tabs" id="skill-tabs"></div>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="projects" id="projects">
+      <div class="inner">
+        <h2>Things I’ve built</h2>
+        <p class="section-note">More on my GitHub.</p>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="band band-pink" id="contact">
+      <div class="inner contact-inner">
+        <div>
+          <h2>Let’s talk</h2>
+          <p class="section-note">Got a project, a question, or a role to fill? Send me a message.</p>
+        </div>
+
+        <div>
+          <div class="email-box">
+            <a id="email-link" href="#"></a>
+            <button class="copy-btn" id="copy-btn" type="button">Copy</button>
+          </div>
+
+          <div class="link-row">
+            <a class="btn" id="link-cv" href="#" target="_blank" rel="noopener noreferrer">CV</a>
+            <a class="btn" id="link-linkedin" href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="btn" id="link-github" href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> <span id="footer-name"></span></p>
+  </footer>
+
+  <!-- ORDER MATTERS: data first, then helpers, then the pieces that use them, main.js last -->
+  <script src="data.js"></script>
+  <script src="helpers.js"></script>
+  <script src="skills.js"></script>
+  <script src="projects.js"></script>
+  <script src="contact.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
